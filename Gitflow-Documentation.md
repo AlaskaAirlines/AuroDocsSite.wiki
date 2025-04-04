@@ -113,7 +113,7 @@ By adhering to this standard, the team ensures consistent commit messages and en
 - **Breaking Changes**:  
   - A bot will analyze every PR for breaking changes and add a label. This will force the PR to require approval from release managers.
 - **PRs trigger releases**:  
-  - Open PRs for any branch: `@aurodesignsystem-dev/auro-formkit:{date}.{pr#}.{iteration#}`.  
-  - Open RC PRs into main: `@aurodesignsystem/auro-formkit:{version}-rc.{iteration#}`.
+  - Open PRs for any branch: `@aurodesignsystem-dev/auro-formkit:{date}.{pr}.{#}`.  
+  - Open RC PRs into main: `@aurodesignsystem/auro-formkit:{version}-rc.{#}`.
 
 By following this Gitflow process, the team ensures a structured and efficient workflow for managing development, testing, and releases.
